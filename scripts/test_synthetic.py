@@ -1,6 +1,10 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
 import numpy as np
-from scene_graph import SceneGraph
-from router import TwoTierRouter
+from core.scene_graph import SceneGraph
+from core.router import TwoTierRouter
 
 def make_unit_vec(seed: int, dim: int = 64) -> np.ndarray:
     rng = np.random.default_rng(seed)

@@ -4,7 +4,8 @@ import math
 import time
 from typing import Callable, List, Optional
 import numpy as np
-from scene_graph import ObjectNode, SceneGraph
+from core.scene_graph import ObjectNode, SceneGraph
+
 
 @dataclass
 class RetrievalDecision:
