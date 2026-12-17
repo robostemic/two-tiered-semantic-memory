@@ -1,2 +1,4 @@
-*__pycache__.py
+*__pycache__
 sample_input
+weights
+yolov8s-worldv2.pt
